@@ -1,0 +1,222 @@
+[
+  {
+    "id": "react-basics",
+    "title": "React.js Fundamentals",
+    "description": "Learn the basics of React.js including components, props, state, and hooks.",
+    "thumbnail": "https://images.unsplash.com/photo-1633356122544-f134324a6cee?w=400&h=250&fit=crop",
+    "youtubeUrl": "https://www.youtube.com/embed/Tn6-PIqc4UM",
+    "duration": "3.5 hours",
+    "students": 15420,
+    "rating": 4.8,
+    "category": "Web Development",
+    "level": "Beginner",
+    "lessons": [
+      {
+        "id": "1",
+        "title": "Introduction to React",
+        "duration": "15 min",
+        "youtubeUrl": "https://www.youtube.com/embed/Tn6-PIqc4UM"
+      },
+      {
+        "id": "2",
+        "title": "Components and JSX",
+        "duration": "25 min",
+        "youtubeUrl": "https://www.youtube.com/embed/SqcY0GlETPk"
+      }
+    ]
+  },
+  {
+    "id": "cybersecurity",
+    "title": "CompTIA Security",
+    "description": "Master cybersecurity fundamentals and prepare for CompTIA Security+ certification.",
+    "thumbnail": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=400&h=250&fit=crop",
+    "youtubeUrl": "https://youtu.be/eILUmCJhl64?si=gTvfNO11E8BNMPTn",
+    "duration": "15 min",
+    "students": 8547,
+    "rating": 4.7,
+    "category": "Cybersecurity",
+    "level": "Beginner",
+    "lessons": [
+      {
+        "id": "1",
+        "title": "Course Introduction",
+        "duration": "15 min",
+        "youtubeUrl": "/0_Course Introduction.mp4"
+      }
+    ]
+  },
+  {
+    "id": "html-css",
+    "title": "Complete HTML and CSS Course",
+    "description": "Learn HTML and CSS from scratch with comprehensive video tutorials in Hindi.",
+    "thumbnail": "https://images.unsplash.com/photo-1621839673705-6617adf9e890?w=400&h=250&fit=crop",
+    "youtubeUrl": "/Html And Css/Complete HTML and CSS Course in Hindi (Indroduction).mp4",
+    "duration": "12+ hours",
+    "students": 25000,
+    "rating": 4.9,
+    "category": "Web Development",
+    "level": "Beginner",
+    "lessons": [
+      {
+        "id": "1",
+        "title": "Course Introduction",
+        "duration": "10 min",
+        "youtubeUrl": "/Html And Css/Complete HTML and CSS Course in Hindi (Indroduction).mp4"
+      },
+      {
+        "id": "2",
+        "title": "How to Follow this Course",
+        "duration": "8 min",
+        "youtubeUrl": "/Html And Css/How to Follow this course (Complete HTML and CSS Course).mp4"
+      },
+      {
+        "id": "3",
+        "title": "What is HTML and CSS - Part 1",
+        "duration": "15 min",
+        "youtubeUrl": "/Html And Css/What is HTML and CSS 1.mp4"
+      },
+      {
+        "id": "4",
+        "title": "What is HTML and CSS - Part 2",
+        "duration": "15 min",
+        "youtubeUrl": "/Html And Css/What is HTML and CSS 2.mp4"
+      },
+      {
+        "id": "5",
+        "title": "What is HTML and CSS - Part 3",
+        "duration": "15 min",
+        "youtubeUrl": "/Html And Css/What is HTML and CSS 3.mp4"
+      },
+      {
+        "id": "6",
+        "title": "What is HTML and CSS - Part 4",
+        "duration": "15 min",
+        "youtubeUrl": "/Html And Css/What is HTML and CSS 4.mp4"
+      },
+      {
+        "id": "7",
+        "title": "What is HTML and CSS - Part 5",
+        "duration": "15 min",
+        "youtubeUrl": "/Html And Css/What is HTML and CSS 5.mp4"
+      },
+      {
+        "id": "8",
+        "title": "What is HTML and CSS - Part 6",
+        "duration": "15 min",
+        "youtubeUrl": "/Html And Css/What is HTML and CSS 6.mp4"
+      },
+      {
+        "id": "9",
+        "title": "What is HTML and CSS - Part 7",
+        "duration": "15 min",
+        "youtubeUrl": "/Html And Css/What is HTML and CSS 7.mp4"
+      },
+      {
+        "id": "10",
+        "title": "What is HTML and CSS - Part 8",
+        "duration": "15 min",
+        "youtubeUrl": "/Html And Css/What is HTML and CSS 8.mp4"
+      },
+      {
+        "id": "11",
+        "title": "What is HTML and CSS - Part 9",
+        "duration": "15 min",
+        "youtubeUrl": "/Html And Css/What is HTML and CSS 9.mp4"
+      },
+      {
+        "id": "12",
+        "title": "What is HTML and CSS - Part 10",
+        "duration": "15 min",
+        "youtubeUrl": "/Html And Css/What is HTML and CSS 10.mp4"
+      },
+      {
+        "id": "13",
+        "title": "What is HTML and CSS - Part 11",
+        "duration": "15 min",
+        "youtubeUrl": "/Html And Css/What is HTML and CSS 11.mp4"
+      }
+    ]
+  },
+  {
+    "id": "java-fundamentals",
+    "title": "Java Programming Fundamentals",
+    "description": "Learn Java programming from basics including JDK setup, variables, data types, and core concepts.",
+    "thumbnail": "https://images.unsplash.com/photo-1517077304055-6e89abbf09b0?w=400&h=250&fit=crop",
+    "youtubeUrl": "/Java/#1 Java Introduction.mp4",
+    "duration": "2+ hours",
+    "students": 18500,
+    "rating": 4.8,
+    "category": "Programming",
+    "level": "Beginner",
+    "lessons": [
+      {
+        "id": "1",
+        "title": "Java Introduction",
+        "duration": "15 min",
+        "youtubeUrl": "/Java/#1 Java Introduction.mp4"
+      },
+      {
+        "id": "2",
+        "title": "Java Development Kit (JDK) Setup",
+        "duration": "12 min",
+        "youtubeUrl": "/Java/#2 Java Development Kit (JDK) Setup.mp4"
+      },
+      {
+        "id": "3",
+        "title": "First Code in Java",
+        "duration": "18 min",
+        "youtubeUrl": "/Java/#3 First Code in Java.mp4"
+      },
+      {
+        "id": "4",
+        "title": "How Java Works",
+        "duration": "20 min",
+        "youtubeUrl": "/Java/#4 How Java Works.mp4"
+      },
+      {
+        "id": "5",
+        "title": "Variables in Java",
+        "duration": "16 min",
+        "youtubeUrl": "/Java/#5 Variables in Java.mp4"
+      },
+      {
+        "id": "6",
+        "title": "Data types in Java",
+        "duration": "22 min",
+        "youtubeUrl": "/Java/#6 Data types in Java.mp4"
+      },
+      {
+        "id": "7",
+        "title": "Literal in Java",
+        "duration": "14 min",
+        "youtubeUrl": "/Java/#7 Literal in Java.mp4"
+      },
+      {
+        "id": "8",
+        "title": "Type Conversion in Java",
+        "duration": "18 min",
+        "youtubeUrl": "/Java/#8 Type Conversion in Java.mp4"
+      }
+    ]
+  },
+  {
+    "id": "ai-chatbot",
+    "title": "AI ChatBot Development",
+    "description": "Learn to create intelligent chatbots using Python and GPT technology in just minutes.",
+    "thumbnail": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=400&h=250&fit=crop",
+    "youtubeUrl": "/AI ChatBot/Create a Python GPT Chatbot - In Under 4 Minutes.mp4",
+    "duration": "4 min",
+    "students": 12300,
+    "rating": 4.9,
+    "category": "Artificial Intelligence",
+    "level": "Intermediate",
+    "lessons": [
+      {
+        "id": "1",
+        "title": "Create a Python GPT Chatbot - In Under 4 Minutes",
+        "duration": "4 min",
+        "youtubeUrl": "/AI ChatBot/Create a Python GPT Chatbot - In Under 4 Minutes.mp4"
+      }
+    ]
+  }
+]
